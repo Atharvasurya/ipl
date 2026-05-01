@@ -1,0 +1,7 @@
+[build]
+  publish = "out"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+  [plugins.inputs]
+    disableRuntime = true

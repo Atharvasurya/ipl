@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[98694,["/_next/static/chunks/168yajz9l_o_c.js","/_next/static/chunks/0n4z.7yu76je-.js","/_next/static/chunks/05k5x1rb_nlzx.js"],"default"]
+3:I[97367,["/_next/static/chunks/168yajz9l_o_c.js","/_next/static/chunks/0n4z.7yu76je-.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"style":{"maxWidth":1400,"margin":"0 auto","padding":"2rem 1.5rem 4rem"},"children":[["$","h1",null,{"style":{"fontFamily":"var(--font-heading)","fontSize":"clamp(1.75rem, 3vw, 2.5rem)","fontWeight":800,"marginBottom":"0.5rem"},"children":["Player ",["$","span",null,{"style":{"color":"var(--accent-yellow)"},"children":"Hub"}]]}],["$","p",null,{"style":{"color":"var(--text-secondary)","marginBottom":"2rem"},"children":"IPL 2026 stats, form ratings & AI impact scores"}],["$","$L2",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/05k5x1rb_nlzx.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"cjiDHHunLCQigRvfKgeGP"}
+5:null

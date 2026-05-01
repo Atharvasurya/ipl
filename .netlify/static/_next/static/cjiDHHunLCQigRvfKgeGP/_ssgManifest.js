@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fmatches\u002F[matchId]","\u002Fteams\u002F[teamSlug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
