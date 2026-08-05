@@ -147,6 +147,7 @@ h1, h2, h3, h4, h5, h6 {
   grid-template-columns: 1fr 320px;
   gap: 1.25rem;
   align-items: start;
+  color: red; // new comment for coderabbit
 }
 
 .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
